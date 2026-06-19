@@ -1,7 +1,7 @@
 {
   "name": "login-page",
   "version": "0.1.0",
-  "homepage": "https://modweeb-widget.github.io/login-page",
+  "homepage": ".",
   "private": true,
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
