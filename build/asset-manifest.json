@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/login-page/static/css/main.96b0c934.css",
+    "main.js": "/login-page/static/js/main.153956dc.js",
+    "index.html": "/login-page/index.html",
+    "main.96b0c934.css.map": "/login-page/static/css/main.96b0c934.css.map",
+    "main.153956dc.js.map": "/login-page/static/js/main.153956dc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.96b0c934.css",
+    "static/js/main.153956dc.js"
+  ]
+}
